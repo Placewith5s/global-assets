@@ -26,11 +26,8 @@ html {
 @supports (scrollbar-gutter: stable) {
     html {scrollbar-gutter: stable}
 }
-body,
-main {
-    max-width: 100%;
-    min-height: 100svh
-}
+body {min-height: 100svh}
+main {max-width: 100%}
 body {
     background-color: var(--bg);
     color: var(--fg)
