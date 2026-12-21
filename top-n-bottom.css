@@ -212,7 +212,7 @@ nav.desktop-links details.dropdown-menu-container a {
         padding-top: .5rem
     }
 }
-main section:not(:last-child) {margin-bottom: 10rem}
+main section:not(:last-child) {margin-bottom: 9rem}
 button.menu-icon {
     backdrop-filter: blur(1rem);
     border: 0.06rem solid var(--fg);
